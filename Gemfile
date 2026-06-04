@@ -50,7 +50,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
   gem "solargraph", "~> 0.58.3"
-  gem 'rubocop', '~> 1.86'
+  gem 'rubocop', '~> 1.87'
   gem 'dotenv-rails', '~> 3.2'
   gem 'rufo', '~> 0.18.2'
   gem 'bullet', '~> 8.1'
